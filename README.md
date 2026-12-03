@@ -51,4 +51,4 @@ Resultado esperado: 22 tabelas, 4 views e 5 procedures (com o 04b).
 
 ## Integrante
 
-- SEU NOME COMPLETO – @SEU-USUARIO-GITHUB
+- Thiago Silva Lucas Peres RA:20802187 – @THIPERES24
