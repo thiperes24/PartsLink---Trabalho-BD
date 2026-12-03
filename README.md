@@ -39,6 +39,9 @@ mysql -u root -p partslink < sql/06_indices_views_consultas.sql
 
 Documentação: [`docs/DER.md`](docs/DER.md) · [`docs/DICIONARIO_DADOS.md`](docs/DICIONARIO_DADOS.md)
 
+Protótipo (Figma): (https://www.figma.com/community/file/1710328699386822920)
+Arquivo do protótipo: [`figma/`](figma/)
+
 Resultado esperado: 22 tabelas, 4 views e 5 procedures (com o 04b).
 
 ## Auditoria e LGPD (resumo)
