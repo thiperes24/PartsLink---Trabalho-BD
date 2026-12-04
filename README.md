@@ -68,4 +68,4 @@ O protótipo é navegável (modo Present) e tem três perfis de acesso:
 
 ## Integrante
 
-- SEU NOME COMPLETO – @SEU-USUARIO-GITHUB
+- THIAGO SILVA LUCAS PERES – @THIPERES24
