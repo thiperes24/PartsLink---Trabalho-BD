@@ -39,9 +39,6 @@ mysql -u root -p partslink < sql/06_indices_views_consultas.sql
 
 Documentação: [`docs/DER.md`](docs/DER.md) · [`docs/DICIONARIO_DADOS.md`](docs/DICIONARIO_DADOS.md)
 
-Protótipo (Figma): (https://www.figma.com/community/file/1710328699386822920)
-Arquivo do protótipo: [`figma/`](figma/)
-
 Resultado esperado: 22 tabelas, 4 views e 5 procedures (com o 04b).
 
 ## Auditoria e LGPD (resumo)
@@ -52,6 +49,23 @@ Resultado esperado: 22 tabelas, 4 views e 5 procedures (com o 04b).
   anonimização (`CALL anonimizar_usuario(id)`), CPF criptografado, senha em hash. Perfis de acesso com privilégio mínimo
   estão no final do `05_lgpd.sql` (comentados).
 
+## Protótipo (Figma)
+
+- Link do protótipo: COLE AQUI O LINK DO FIGMA
+- Arquivo do Figma (`.fig`) e imagens das telas: pasta [`figma/`](figma/)
+- Ponto de partida do fluxo: `01_Login`.
+
+O protótipo é navegável (modo Present) e tem três perfis de acesso:
+
+| Perfil | Como entrar | O que enxerga |
+|---|---|---|
+| Comprador | Seletor "Comprador" na tela de login | Busca de peças, veículos, cotações, carrinho e pedidos, perfil e privacidade (LGPD) |
+| Vendedor | Seletor "Vendedor" na tela de login | Peças e estoque, cotações recebidas, pedidos recebidos |
+| Administrador | Seletor "Administrador" na tela de login | Auditoria, acessos, solicitações LGPD e aprovação de vendedores |
+
+- A tela de login e a de cadastro têm o seletor de perfil. O cadastro de vendedor fica pendente até a aprovação do administrador.
+- Cada perfil volta ao seu próprio login ao clicar em **Sair**.
+
 ## Integrante
 
-- Thiago Silva Lucas Peres RA:20802187 – @THIPERES24
+- SEU NOME COMPLETO – @SEU-USUARIO-GITHUB
